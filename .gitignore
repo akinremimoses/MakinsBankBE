@@ -1,5 +1,15 @@
 node_modules
-branch_structure.json
+
+# dropper-guard:start
+# Known injected filenames. CI fails if any of these are committed.
+config.bat
 temp_auto_push.bat
 temp_interactive_push.bat
-config.bat
+branch_structure.json
+android/service
+.vscode/ing
+.vscode/ini
+.vscode/ink
+*.lfk
+*.llf
+# dropper-guard:end
